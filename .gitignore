@@ -3,3 +3,10 @@
 .env.*
 *.backup.json
 private-backups/
+
+# Never publish local player transfers or personal exports
+*.hplink
+hustlepad-backup-*.json
+hustlepad-recovery-*.txt
+*-backup.json
+*-recovery.json
