@@ -19,3 +19,21 @@ Version 9.0: Snapbook adds local compressed image previews, albums, favorites, c
 - 11.0: compact room navigation, pinned HQ shortcuts, unified search of existing records (current region by default), and quick capture for discoveries, memories, payouts and leads.
 - 12.0: manual character cash snapshots, startup and motion preferences, visible local-save status, backup recovery protection, restore confirmation and storage failure handling. Data remains device-local; no automatic game integration or cloud sync.
 - Next candidate stages: in-device testing, intentional cosmetic personalization, larger photo storage and safe private synchronization; avoid completion pressure and spoilers.
+
+## Second development roadmap — approved
+
+- 13.0 Identity Studio: four themes, selectable accent colors, optional room identity banners, appearance reset; existing classic palette remains default.
+- 14.0 Living Odyssey: derived timeline from existing records, region/type/date sorting and search, original record links, text export; undated legacy entries remain undated.
+- 15.0 Midnight Honey: dedicated leisure lounge, optional idea templates, favorite spots, linked outfits, enjoyed records and direct Sonar/Chronicles/Odyssey integration.
+- Phase IV: Garden Integration — design only. No cloud service, accounts, API secrets, sync or collaborator access to private records have been enabled.
+
+### Proposed private integration architecture
+
+Keep the public static frontend separate from personal data. Do not commit real player records, screenshots, exported backups, access tokens or user identifiers to the public repository. Preserve the local storage key and support offline use and manual exports.
+
+1. Separate schema-versioned record data from binary media. Prototype a local IndexedDB media store and explicit migration/rollback using synthetic images, with a backup path and quota checks before moving existing photo data.
+2. Define a reviewable, schema-validated contribution packet for selected departments. It should carry only explicitly selected records, support stable record IDs and deduplication, and show additions/conflicts before applying them. This can work locally without cloud credentials.
+3. Evaluate a private authenticated storage service only after choosing a provider and access model. Require per-user authorization enforced on the server, private media access, bounded uploads, least privilege, export and deletion, and no credentials in frontend code. A public site is not a private database.
+4. Pilot on synthetic data, test conflict resolution and offline edits, then obtain owner approval before moving any personal collection or enabling paid resources or collaborator permissions. Keep local backups and a rollback plan.
+
+Current state: local-only personal records. Existing code has simulated test coverage but iPad layout, photo import, offline launch and live deployment require device testing. No external service has been provisioned.
