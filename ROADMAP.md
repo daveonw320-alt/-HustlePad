@@ -37,3 +37,5 @@ Keep the public static frontend separate from personal data. Do not commit real 
 4. Pilot on synthetic data, test conflict resolution and offline edits, then obtain owner approval before moving any personal collection or enabling paid resources or collaborator permissions. Keep local backups and a rollback plan.
 
 Current state: local-only personal records. Existing code has simulated test coverage but iPad layout, photo import, offline launch and live deployment require device testing. No external service has been provisioned.
+
+- 16.0: Midnight Honey now has separate Bonnie & Clyde and Personal Edition rooms. Personal Edition stores player-selected adult fictional character and glamour images locally; its records are excluded from ordinary search, Odyssey, newsroom and Chronicles exports. Full backups include them. Shared compressed photo allowance with Snapbook remains approximately 1.8 MB. No authentication or cloud sync added.
