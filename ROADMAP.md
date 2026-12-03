@@ -39,3 +39,9 @@ Keep the public static frontend separate from personal data. Do not commit real 
 Current state: local-only personal records. Existing code has simulated test coverage but iPad layout, photo import, offline launch and live deployment require device testing. No external service has been provisioned.
 
 - 16.0: Midnight Honey now has separate Bonnie & Clyde and Personal Edition rooms. Personal Edition stores player-selected adult fictional character and glamour images locally; its records are excluded from ordinary search, Odyssey, newsroom and Chronicles exports. Full backups include them. Shared compressed photo allowance with Snapbook remains approximately 1.8 MB. No authentication or cloud sync added.
+
+## Integration releases
+
+- 17.0 Memory Expansion: local IndexedDB image storage, up to 32 MB encoded JPEG previews subject to browser quota, explicit legacy migration, portable full backups including image content, restore and rollback protections, 1.8 MB inline fallback. Originals remain separate. Simulated database and failure tests passed; actual Safari IndexedDB and large backup testing still required. Unreferenced image blobs may remain in IndexedDB after replacement/removal; physical cleanup and storage reclamation remain future work.
+- 18.0 Sarah Exchange: text-only versioned contribution packets, review/selection, seven allowlisted departments, additive import, conflict and duplicate detection, local import history and copyable contributor guide. No personal gallery, financial records, media, settings or cloud credentials accepted. Contributor identity and in-game claims are not independently verified. Import is explicitly user-reviewed; no automatic sync.
+- 19.0 Garden Link and 20.0 Companion Framework remain planned. No hosted database, external account, paid service or cloud transfer has been provisioned. Test versions 17–18 on iPad before moving important data or depending on expanded storage.
