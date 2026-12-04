@@ -71,3 +71,15 @@ The planned milestones 24–29 shipped together rather than as six individually 
 - 30.0 polish: focus outlines, photo-import error details, restore summary for vehicle photos, guarded backup during media writes, radar selection labels and synthetic navigation/touch/migration/portable-media regression tests.
 
 All 16 starter expeditions remain and the Vice City starter catalog remains empty. Existing local storage key preserved. Actual Safari layout, sound, photo import and live deployment require verification; this is not a full device performance audit. Orphan image cleanup and automatic cloud sync remain outstanding. No player content was added to the public repo.
+
+## Living Leonida expansion — 31–37
+
+- 31.0 Leonida Atlas: blank editable regional schematic with user-positioned discovery pins, categories, notes, favorites and optional expedition links. Not an official geographic game map.
+- 32.0 Hustle Fest 2.0: region/character/date/favorite-filtered payout views, daily bars, personal effort labels and optional dated allowance separate from wallet snapshots; recorded spending by category. Unknown costs remain unknown.
+- 33.0 Leonida Phone: local launcher, selectable wallpapers and app tiles, recorded contact profiles, explicitly requested fictional inbox messages; no game integration or push notifications.
+- 34.0 Radio Leonida: user-entered stations, songs, collections, favorites and optional HTTPS music links; no actual streaming or preloaded music.
+- 35.0 Safehouse Sanctuary: user-recorded homes with regional views, linked outfit/vehicle notes, favorites and local screenshots included in portable backups.
+- 36.0 Spontaneity Engine: optional mood/time/character/cost-filtered suggestions from known records and generic leisure ideas. Unknown costs excluded in free/light modes; duration and character labels are suggestions, not verified gameplay constraints. No automatic itinerary or task queue.
+- 37.0 maintenance: read-only IndexedDB key/reference diagnostics, quota estimate when available, exportable aggregate diagnostic report, future-version and unsupported-image startup guards, integrated search/Odyssey for new discovery/music/home records, regression tests with synthetic records and mocked browser/storage.
+
+These were committed in three development batches (32, 35, 37) with a final polish patch. Existing storage key, original 16 expeditions, cash, preferences and private gallery separation preserved in simulated migration. Actual Safari layout, image performance, transfer and device tests are outstanding. No automatic orphan deletion: cross-tab protection is not yet established. Gallery loading optimization and full-size backup stress tests remain future work. No live game data or personal records uploaded.
