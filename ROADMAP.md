@@ -83,3 +83,11 @@ All 16 starter expeditions remain and the Vice City starter catalog remains empt
 - 37.0 maintenance: read-only IndexedDB key/reference diagnostics, quota estimate when available, exportable aggregate diagnostic report, future-version and unsupported-image startup guards, integrated search/Odyssey for new discovery/music/home records, regression tests with synthetic records and mocked browser/storage.
 
 These were committed in three development batches (32, 35, 37) with a final polish patch. Existing storage key, original 16 expeditions, cash, preferences and private gallery separation preserved in simulated migration. Actual Safari layout, image performance, transfer and device tests are outstanding. No automatic orphan deletion: cross-tab protection is not yet established. Gallery loading optimization and full-size backup stress tests remain future work. No live game data or personal records uploaded.
+
+## Connected Adventures — 38–40
+
+- 38.0 Adventure Deck: reusable optional collections of ideas with links to existing records, favorites, region filtering and random selection of an available linked record. No completion tracking or required order.
+- 39.0 Discovery Scrapbook: user-entered small discoveries, categories, notes, dates, regional filters, favorites and optional locally stored screenshots. Integrated with search and Living Odyssey.
+- 40.0 Connected records: searchable linking from decks and scrapbook entries to existing expeditions, locations, hustles, outfits, leisure ideas, music, homes, photos, news, literature, contacts, journal and discoveries. Links resolve existing records and can be removed independently; missing targets are labeled. Personal Edition is excluded. Expanded Chronicles text export and restore summary. Photo references included in portable and encrypted backups.
+
+Combined release; source and simulated migration, navigation, link/unlink, photo portability and separation tests passed. Live deployment and actual iPad touch/visual/storage testing remain unverified. No live game integration, automatic sync or physical orphan cleanup. No new story content or personal data published.
