@@ -91,3 +91,15 @@ These were committed in three development batches (32, 35, 37) with a final poli
 - 40.0 Connected records: searchable linking from decks and scrapbook entries to existing expeditions, locations, hustles, outfits, leisure ideas, music, homes, photos, news, literature, contacts, journal and discoveries. Links resolve existing records and can be removed independently; missing targets are labeled. Personal Edition is excluded. Expanded Chronicles text export and restore summary. Photo references included in portable and encrypted backups.
 
 Combined release; source and simulated migration, navigation, link/unlink, photo portability and separation tests passed. Live deployment and actual iPad touch/visual/storage testing remain unverified. No live game integration, automatic sync or physical orphan cleanup. No new story content or personal data published.
+
+## Creative Districts — 41–47
+
+- 41 Director’s Studio: ordered photo storyboards referencing original public-on-device gallery records, captions, scene ordering, manual swipe/arrow preview and caption export. No rendered video or autoplay; Personal Edition and fictional guest artwork excluded from source selection.
+- 42 Taste of Leonida: encountered restaurants, meals, menus, notes, favorites and optional screenshots.
+- 43 Wild Leonida: user-entered wildlife sightings, habitat/behavior observations and unidentified sightings; no preloaded species or locations.
+- 44 Bonnie & Clyde Journal: interaction observations without relationship scores or completion targets.
+- 45 Garden Guestbook: original fictional iRealm scenes and artwork, explicitly labeled, separate from observed gameplay.
+- 46 Expedition Workshop 2.0: blank templates, unsaved draft, optional pickups and unknown prices, validated transactional save and cancel; no preloaded destinations.
+- 47 Design Studio: spacing, corners, reading text size, higher contrast, custom accent with luminance-based button text and restore defaults. Existing themes and Calm/Pocket preferences retained.
+
+Combined release in two development batches and polish. Simulated migration, room navigation, draft save/cancel, storyboard reference, private-gallery separation, search/Odyssey and portable image backup tests passed. Live deployment and real-device Safari testing remain unverified; no video rendering, automatic cloud sync, physical orphan cleanup or game integration. Original 16 expeditions and empty Vice City starter catalog preserved. No player data published.
