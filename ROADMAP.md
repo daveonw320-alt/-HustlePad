@@ -58,3 +58,16 @@ Current state: local-only personal records. Existing code has simulated test cov
 
 - 22.0: configurable cockpit with up to six optional reorderable dashboard tiles, compact Pocket Mode, and minimal Ride-Along Mode. Original full navigation remains available.
 - 23.0: separate cinematic galleries for Snapbook and Midnight Honey Personal Edition, manual swipe/arrow browsing, optional captions, favorites and edit access; respect current gallery filters and count preferences. Quick Capture now returns to Ride-Along Mode, with a cancel option. Simulated migration, navigation, album isolation, favorite and capture tests passed. Actual iPad touch and responsive layout verification remain outstanding. Department-specific visual makeovers and optional sensory feedback remain candidates, not shipped.
+
+## Department Renaissance — combined 30.0 release
+
+The planned milestones 24–29 shipped together rather than as six individually deployed versions.
+- Fashion Studio: swipeable saved looks, palettes, favorite selection and Bonnie & Clyde wardrobe filter, existing editor retained.
+- Motorworks: swipeable personal and fleet vehicle showcase, installed-mod summaries, local screenshot attachments included in portable and encrypted backups.
+- Broadcasting Network: desk-specific featured headlines, scrollable ticker, Snapmatic and iRealm Edition styling, optional animation off by default. No external feed.
+- Velvet Edition: date inspiration cards, separate Personal Edition styling and existing cinematic gallery.
+- Sonar 3.0: selectable radar blips for up to 24 recorded destinations, direct selector remains available, optional synthesized tones off by default, calm/reduced-motion behavior.
+- Cultural Quarter: bookshelf-style publication browser and associate profile grid linking to the existing detailed records.
+- 30.0 polish: focus outlines, photo-import error details, restore summary for vehicle photos, guarded backup during media writes, radar selection labels and synthetic navigation/touch/migration/portable-media regression tests.
+
+All 16 starter expeditions remain and the Vice City starter catalog remains empty. Existing local storage key preserved. Actual Safari layout, sound, photo import and live deployment require verification; this is not a full device performance audit. Orphan image cleanup and automatic cloud sync remain outstanding. No player content was added to the public repo.
