@@ -103,3 +103,7 @@ Combined release; source and simulated migration, navigation, link/unlink, photo
 - 47 Design Studio: spacing, corners, reading text size, higher contrast, custom accent with luminance-based button text and restore defaults. Existing themes and Calm/Pocket preferences retained.
 
 Combined release in two development batches and polish. Simulated migration, room navigation, draft save/cancel, storyboard reference, private-gallery separation, search/Odyssey and portable image backup tests passed. Live deployment and real-device Safari testing remain unverified; no video rendering, automatic cloud sync, physical orphan cleanup or game integration. Original 16 expeditions and empty Vice City starter catalog preserved. No player data published.
+
+## 48.0 Garden Link 2.0 — Sarah Bridge
+
+Selected record briefings, explicit preview, copy/share/download, no preselected records or persistent sharing permissions. Text-only; no raw photos, private gallery, wallet snapshots or credentials. Expanded Sarah Exchange to 11 departments, including Atlas, Scrapbook, Radio and new Sonar stops without pickups. Local encrypted transfers retained. Mocked DOM/storage tests passed for selection, exclusion, migration, additive import, duplicate and unknown-region rejection. Supabase staging schema and activation gates in garden-link/ are drafts, not deployed or database-tested. No backend project provisioned, no cloud sync, no personal data uploaded. Safari and live deployment remain unverified.
